@@ -1,0 +1,302 @@
+{
+  "schemaVersion": 1,
+  "inventoryAsOf": "2026-10-26",
+  "format": "Samsung Smart Switch backup, not Android boot/system image",
+  "deviceModel": "SM-S928U",
+  "restoreFolderName": "SmartSwitchBackup2",
+  "backupTimestamp": "1792990163950",
+  "structure": "SmartSwitchBackup2/<device-specific backup folder>/<timestamp>/",
+  "fileCount": 258,
+  "physicalBytes": 1501092249,
+  "categories": {
+    ".nomedia": {
+      "files": 1,
+      "bytes": 82
+    },
+    "APKFILE": {
+      "files": 23,
+      "bytes": 934529747
+    },
+    "CMC": {
+      "files": 1,
+      "bytes": 405
+    },
+    "COLORTHEME": {
+      "files": 2,
+      "bytes": 54826
+    },
+    "DIRECTDIALWIDGET": {
+      "files": 2,
+      "bytes": 41895
+    },
+    "DISABLEDAPPS": {
+      "files": 1,
+      "bytes": 24117
+    },
+    "DUALCLOCKWIDGET": {
+      "files": 2,
+      "bytes": 43763
+    },
+    "DYNAMIC_LOCK_SCREEN": {
+      "files": 2,
+      "bytes": 52744
+    },
+    "GALLERYEVENT": {
+      "files": 1,
+      "bytes": 586074
+    },
+    "GALLERYSETTING": {
+      "files": 1,
+      "bytes": 1322
+    },
+    "GALLERYWIDGET": {
+      "files": 2,
+      "bytes": 59446
+    },
+    "GALLERY_CLOUD_SYNC": {
+      "files": 1,
+      "bytes": 296
+    },
+    "GALLERY_PET_SERVICE": {
+      "files": 1,
+      "bytes": 472
+    },
+    "HOMESCREEN": {
+      "files": 2,
+      "bytes": 64304
+    },
+    "LOCKSCREEN": {
+      "files": 2,
+      "bytes": 29110
+    },
+    "MEDIASEARCH": {
+      "files": 1,
+      "bytes": 653016
+    },
+    "PERSONAL_DATA_CORE": {
+      "files": 1,
+      "bytes": 52426
+    },
+    "PHOTO": {
+      "files": 193,
+      "bytes": 560382476
+    },
+    "PathMap.json": {
+      "files": 1,
+      "bytes": 3256
+    },
+    "RUNESTONE": {
+      "files": 1,
+      "bytes": 526673
+    },
+    "SECMP": {
+      "files": 1,
+      "bytes": 1548949
+    },
+    "SHORTCUT": {
+      "files": 2,
+      "bytes": 378442
+    },
+    "SMARTSWITCH_LOG": {
+      "files": 1,
+      "bytes": 457321
+    },
+    "SMART_SUGGESTIONS": {
+      "files": 2,
+      "bytes": 97880
+    },
+    "STORY_SERVICE": {
+      "files": 1,
+      "bytes": 330
+    },
+    "SmartSwitchBackup.bk": {
+      "files": 1,
+      "bytes": 284256
+    },
+    "SmartSwitchBackupInf.bk": {
+      "files": 1,
+      "bytes": 101
+    },
+    "SmartSwitchBackupInf.bk_backup": {
+      "files": 1,
+      "bytes": 101
+    },
+    "WALLPAPER": {
+      "files": 2,
+      "bytes": 251534
+    },
+    "WALLPAPER_SETTING": {
+      "files": 2,
+      "bytes": 848998
+    },
+    "WEATHERSERVICE": {
+      "files": 2,
+      "bytes": 35935
+    },
+    "__device_metadata__": {
+      "files": 1,
+      "bytes": 81952
+    }
+  },
+  "encryptedMetadata": [
+    "SmartSwitchBackup.bk",
+    "APKFILE/AppList.bk"
+  ],
+  "inspectionBoundary": "Complete source-directory inventory, byte counts and SHA-256 hashes, filenames and readable generic Smart Switch size metadata only. Every supplied restore file is retained unchanged. No encrypted backup, photo, account, wallet, profile or personal log content was decrypted or opened. Encrypted/restored app versions and launcher-state assertions are not established by this inventory.",
+  "softwarePayloads": [
+    {
+      "file": "com.amazon.mp3.enc",
+      "bytes": 227291248,
+      "sha256": "6fc6d6710429aea5c82b3f34d46b2f2303cbd3ee02dd90d4ce5de994bd391c6d",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.amazon.mp3_split_config.arm64_v8a.apk",
+      "bytes": 65769948,
+      "sha256": "f02632e70aa2999001298b7be82e01e21d8c724e7cb02ee7e9b99417baa5e509",
+      "format": "apk-split"
+    },
+    {
+      "file": "com.amazon.mp3_split_config.xxhdpi.apk",
+      "bytes": 3607663,
+      "sha256": "020cbb4775bb469735c1f2d787188df03b23aee815aa66f2ea3a47ec50d6e4a0",
+      "format": "apk-split"
+    },
+    {
+      "file": "com.apple.android.music.enc",
+      "bytes": 60495952,
+      "sha256": "fc3bc233bd5bc4860391f36cfbd8864d2bde1e82025fa97242276a814d191bab",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.apple.android.music_split_config.arm64_v8a.apk",
+      "bytes": 39078075,
+      "sha256": "e7dbcd1aff5edefa3096d8d77f2aaaa6477e577ca8d683cac2a00f8da238e0ab",
+      "format": "apk-split"
+    },
+    {
+      "file": "com.apple.android.music_split_config.xxhdpi.apk",
+      "bytes": 534362,
+      "sha256": "99da8ffd0066398e275215cd726df3df8d324850e7c4e2ff89f8204bd34708c9",
+      "format": "apk-split"
+    },
+    {
+      "file": "com.bishiki.visausd.local.enc",
+      "bytes": 29960128,
+      "sha256": "4508df64537d76000373323a1ee7a640633577b723b32cc14b4f40a72031f876",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.dualscan.bishiki.draw.enc",
+      "bytes": 43082240,
+      "sha256": "6fb6a747558fe29f74473f0e6cd4b19a0d2b98fbbb149b629181303b93811e88",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.dualscan.concertparty.enc",
+      "bytes": 46821520,
+      "sha256": "f69ab6e59bd92f86f3764bafcb4bed18383a23320f68a5d72c1900d2e0694f80",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.dualscan.guard.enc",
+      "bytes": 29505376,
+      "sha256": "d7230e76454d5608b0de8a3c8423ec54e059d6c893c6e04dcc42a6e70bcb27c9",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.dualscan.ldacactivator.enc",
+      "bytes": 33856,
+      "sha256": "38a0181be23dd1868fd78b70a8a94332436d2e3edd24a40afda8d8ff1e3aeed8",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.dualscan.mp.enc",
+      "bytes": 47545472,
+      "sha256": "afa61a98c96901b5f592ff77d7bb9b5d6fed2f5d5c7579f5c9374e4c48b27034",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.dualscan.usps.postalcash.enc",
+      "bytes": 143999136,
+      "sha256": "dbee4fe8f1091c1ac639f55166f63d92cdd9324b95e1c027b1f1379c0a3e95d1",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.suno.android.enc",
+      "bytes": 48777824,
+      "sha256": "6d70d697cefbc8403d2258e7a9612a6aa2fd3c007ed8646e368acd904ef1b6ae",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.suno.android_split_config.arm64_v8a.apk",
+      "bytes": 6362160,
+      "sha256": "d493de695a05d3f9cac90cac4716833b1d15a286c03252c901eacb8e158906f0",
+      "format": "apk-split"
+    },
+    {
+      "file": "com.suno.android_split_config.xxhdpi.apk",
+      "bytes": 266084,
+      "sha256": "d73afc6c4dff0b3648291bc02bcca1fa8cb798761c57fe535e34ce11996b62d5",
+      "format": "apk-split"
+    },
+    {
+      "file": "com.usps.myusps_mobile_app_android.enc",
+      "bytes": 9769488,
+      "sha256": "cfc2039c80006f0ce0b6525d5c384d711399c5039219adcd8dde1c1c917312c2",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "com.ustfdatv.typelockergmail.enc",
+      "bytes": 1693696,
+      "sha256": "13997a54fe561e6bddf00d06c72f474e09d9f0db15c1eb147eed796a1f3e173d",
+      "format": "encrypted-base-apk"
+    },
+    {
+      "file": "io.horizontalsystems.bankwallet.enc",
+      "bytes": 102542608,
+      "sha256": "1573d6d9abfd772a24c0c8b1ccc76a329382724b6c2881ad0e9c6e5c192e807e",
+      "format": "encrypted-base-apk"
+    }
+  ],
+  "companionRelease": {
+    "fullStackFileCount": 468,
+    "fullStackBytes": 2597170175,
+    "oemFolder": "USTFD USPS CRADA APPS Oct 2026",
+    "oemFiles": 18,
+    "oemBytes": 516448078,
+    "artFolder": "Dualscan Art Collection",
+    "artFiles": 191,
+    "artBytes": 560264205,
+    "hashManifest": "RELEASE_SHA256.json",
+    "standaloneApkManifest": "manifests/oem-apk-release.json"
+  },
+  "shareLitePlacement": "Dualscan Share Lite 1.1.1 is provided as a standalone OEM APK. This supplied restore tree does not contain com.dualscan.share.lite.enc; no file was injected into the Smart Switch backup.",
+  "unverified": [
+    "Restored versions of encrypted base APKs",
+    "Receiver-specific restore compatibility and post-restore tray database positions",
+    "Source export encryption selection and current launcher alias states",
+    "Physical USB ADC/DAC qualification"
+  ],
+  "releaseReadiness": {
+    "publicationAuthorization": "Owner explicitly requested public GitHub replacement with this complete supplied October 26 SmartSwitchBackup2 export while retaining the other USPS apps and existing companion materials.",
+    "sanitizationPerformed": false,
+    "restoreTestPassed": false,
+    "verificationScope": "Complete source inventory, physical byte counts and SHA-256 hashes. Root publication checks the copied repository payload and actual public archive separately. Receiving-device restoration remains untested."
+  },
+  "diamondPlayerPlacement": "The supplied replacement Smart Switch tree includes APKFILE/com.dualscan.mp.enc. Diamond Player 1.4.3 is also retained as USTFD USPS CRADA APPS Oct 2026/Diamond-Player-1.4.3.apk. The encrypted base APK was not decrypted to verify its restored version or match it to the standalone APK.",
+  "exportEncryptionChoice": "unknown",
+  "exportEncryptionEvidence": "Not established from the readable generic metadata. Opaque backup containers were not decrypted.",
+  "sourceDeviceReportedLogicalBytes": 2002290297,
+  "knownExportFailureMarkers": [],
+  "sourceContentInventorySha256": "9ff8d682b6b8dea16e55b605d77b6e8f6e35f1da74188b2d44a63e7458d7129b",
+  "sourceContentInventoryEncoding": "SHA256 of UTF-8 lines ordered lexicographically by release-root relative path: sha256 + SPACE + decimalBytes + SPACE + relativePath + LF",
+  "bishikiDrawPlacement": "The fresh supplied restore tree includes APKFILE/com.dualscan.bishiki.draw.enc. Standalone Bishiki-Draw-0.4.10.apk (version code15) is also published in the OEM folder. The encrypted base APK was not decrypted to verify its restored version or match it to the standalone APK.",
+  "visausdPlacement": "The fresh supplied restore tree includes APKFILE/com.bishiki.visausd.local.enc. Standalone VisaUSD-1.0.17.apk (version code19) is published in the OEM folder; its version is independent of the encrypted restore-container identity.",
+  "sourceDeviceReportedLogicalBytesEvidence": "Matching numeric size fields in the readable generic SmartSwitchBackupInf.bk and SmartSwitchBackupInf.bk_backup metadata; distinct from physical file bytes.",
+  "backupCreatedAtUtc": "2026-10-26T04:49:23.950Z",
+  "backupCreatedAtAmericaNewYork": "2026-10-26T00:49:23.950-04:00",
+  "failureMarkerInspectionScope": "File and directory names only; encrypted or personal log contents were not opened.",
+  "postalCashPlacement": "The new restore tree includes APKFILE/com.dualscan.usps.postalcash.enc. Standalone USPS-Postal-Cash-1.0.3.apk (version code 4) is retained in the OEM folder. The encrypted base container was not decrypted to verify its restored version or match it to that standalone APK.",
+  "retainedUspsPlacement": "The supplied tree also includes encrypted USPS Banking and legacy USPS Wallet base containers. Existing standalone USPS Banking, USPS Money and legacy USPS Wallet installers are retained as requested; standalone versions do not establish restored versions."
+}
